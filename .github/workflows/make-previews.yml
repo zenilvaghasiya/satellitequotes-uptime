@@ -1,0 +1,27 @@
+# Makes contractors' own previews for a pitch list (on demand only). Calls
+# the site's public preview maker; no secrets. Logs are public and hold only
+# the companies' own public details and their preview links.
+name: Make previews
+
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        description: "List JSON path, e.g. lists/batch5-previews.json"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/make-previews.mjs "$LIST"
+        env:
+          LIST: ${{ inputs.list }}
