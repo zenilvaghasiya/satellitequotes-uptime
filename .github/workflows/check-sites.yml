@@ -1,0 +1,30 @@
+# Reads contractors' own public websites for a pitch list: confirms the
+# company and town are on the site, lists the business email the site itself
+# shows, and flags an instant-quote tool already there. On demand only (never
+# scheduled). Lives here because public repos run Actions free. No secrets.
+# Research only: nothing is sent or submitted. Logs are public; they hold
+# only business details each company publishes on its own site.
+name: Check sites
+
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        description: "Candidates JSON path, e.g. lists/miami-capone.json"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check-sites.mjs "$LIST"
+        env:
+          LIST: ${{ inputs.list }}

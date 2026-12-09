@@ -1,0 +1,14 @@
+[
+ {"name":"DR Construction & Roofing","match":"dr construction|dr roofing","place":"Kendall|Miami|, ?FL|Florida","domains":["drconstructionandroofing.com"]},
+ {"name":"Vizcaya Roofing","match":"vizcaya","place":"Kendall|Miami|, ?FL|Florida","domains":["vizcayaroofing.com"]},
+ {"name":"Big Al's Roofing","match":"big al","place":"Kendall|Miami|, ?FL|Florida","domains":["bigalsroofing.com"]},
+ {"name":"Frontline Restoration","match":"frontline","place":"Kendall|Miami|, ?FL|Florida","domains":["frontlinerestoration.com"]},
+ {"name":"Duke Contractors","match":"duke","place":"Kendall|Miami|, ?FL|Florida","domains":["dukecontractors.net"]},
+ {"name":"Into The Blue Roofing","match":"into the blue","place":"Cutler Bay|Miami|, ?FL|Florida","domains":["intotheblueroofing.com"]},
+ {"name":"BGI Roofing","match":"bgi","place":"Kendall|Miami|, ?FL|Florida","domains":["bgiroofing.com"]},
+ {"name":"Extreme Roofing","match":"extreme roofing","place":"Kendall|Miami|, ?FL|Florida","domains":["extremeroofingmiami.com"]},
+ {"name":"Kaizen Roofing","match":"kaizen","place":"Cutler Bay|Miami|, ?FL|Florida","domains":["kaizenroofingmiami.com"]},
+ {"name":"Istueta Roofing","match":"istueta","place":"Kendall|Miami|, ?FL|Florida","domains":["istuetaroofing.com"]},
+ {"name":"Pinecrest Metal Roof","match":"pinecrest","place":"Pinecrest|Miami|, ?FL|Florida","domains":["pinecrestmetalroof.com"]},
+ {"name":"Capone Construction Company","match":"capone","place":"Fayetteville|, ?GA|Georgia","domains":["caponeconstructioncompany.jobbersites.com"]}
+]
