@@ -1,0 +1,95 @@
+# Is the live site answering? Every 10 minutes.
+#
+# Lives in this public repo because public repos run Actions free; the
+# 10-minute schedule cost ~4,300 private minutes a month. No secrets: it
+# only loads public pages.
+#
+# 15–17 Nov 2026 Vercel switched the whole project off (HTTP 402
+# DEPLOYMENT_DISABLED, Hobby usage limit) for about a day and a half and
+# nothing told us: no alerts, no weekly report, leads lost, and a customer
+# who couldn't reach the cancel page found it first. A down site sends no
+# email of its own, so the check runs here, outside Vercel.
+#
+# Down twice in a row (30 s apart) → the run fails (GitHub emails a failed
+# scheduled run) and an issue labelled "site-down" is opened, which emails
+# the repository's watchers. Back up → the issue is closed with the time.
+
+name: Uptime
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+permissions:
+  issues: write
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Check the site
+        id: check
+        run: |
+          urls="https://www.satellitequotes.com/ https://www.satellitequotes.com/free-roof-quote https://www.satellitequotes.com/widget.js https://www.satellitequotes.com/api/trades"
+          probe() {
+            bad=""
+            for u in $urls; do
+              code=$(curl -s -o /dev/null -m 20 -w '%{http_code}' -A 'SatelliteQuotes-uptime' "$u" || echo 000)
+              err=$(curl -s -I -m 20 "$u" | tr -d '\r' | awk -F': ' 'tolower($1)=="x-vercel-error"{print $2}')
+              [ "$code" = "200" ] || bad="$bad $u → $code ${err}\n"
+            done
+            printf "%b" "$bad"
+          }
+          first=$(probe)
+          if [ -n "$first" ]; then sleep 30; second=$(probe); else second=""; fi
+          if [ -n "$second" ]; then
+            { echo "down<<EOF"; printf "%s\n" "$second"; echo "EOF"; } >> "$GITHUB_OUTPUT"
+            echo "::error::Site down:"; printf "%s\n" "$second"
+          else
+            echo "All up."
+          fi
+
+      - name: Open or update the site-down issue
+        if: steps.check.outputs.down != ''
+        run: |
+          gh label create site-down --color B60205 --description "Live site not answering" 2>/dev/null || true
+          open=$(gh issue list --label site-down --state open --json number --jq '.[0].number')
+          body=$(printf "Checked at %s UTC:\n\n\`\`\`\n%s\n\`\`\`\n\nA 402 with DEPLOYMENT_DISABLED means Vercel paused the project (plan or usage limit): Vercel → Settings → Billing / Usage.\nRun: %s/%s/actions/runs/%s" "$(date -u '+%Y-%m-%d %H:%M')" "${{ steps.check.outputs.down }}" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID")
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "$body"
+          else
+            gh issue create --title "🚨 satellitequotes.com is down" --label site-down --body "$body"
+          fi
+          exit 1
+
+      - name: Close the site-down issue when back up
+        if: steps.check.outputs.down == ''
+        run: |
+          for n in $(gh issue list --label site-down --state open --json number --jq '.[].number' 2>/dev/null || true); do
+            gh issue close "$n" --comment "Back up at $(date -u '+%Y-%m-%d %H:%M') UTC."
+          done
+
+      # GitHub turns off scheduled workflows in a public repo after 60 days
+      # with no commits. An empty commit every ~30 days keeps this one on.
+      - uses: actions/checkout@v4
+        if: always()
+      - name: Keep the schedule alive
+        if: always()
+        run: |
+          last=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - last )) -gt 2592000 ]; then
+            git config user.name "uptime-keepalive"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "Keep the uptime schedule alive"
+            git push
+          fi
