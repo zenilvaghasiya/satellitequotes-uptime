@@ -1,0 +1,228 @@
+[
+ {
+  "name": "Red Turtle Roofing",
+  "match": "red turtle",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "redturtleroofing.com"
+  ]
+ },
+ {
+  "name": "Raptis Roofing",
+  "match": "raptis",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "raptisroofing.com"
+  ]
+ },
+ {
+  "name": "Advantage Roofing Inc",
+  "match": "advantage",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "advantageroofinginc.com",
+   "advantageroofingfl.com"
+  ]
+ },
+ {
+  "name": "Universal Roof & Contracting",
+  "match": "universal",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "universalroofs.com",
+   "universalroofingfl.com"
+  ]
+ },
+ {
+  "name": "One World Roofing",
+  "match": "one world",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "oneworldroofing.com",
+   "oneworldroofingllc.com"
+  ]
+ },
+ {
+  "name": "Alphacore Roofing",
+  "match": "alphacore",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "alphacoreroofing.com"
+  ]
+ },
+ {
+  "name": "Gold Key Roofing",
+  "match": "gold key",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "goldkeyroofing.com"
+  ]
+ },
+ {
+  "name": "Orlando Roofing Solutions",
+  "match": "orlando roofing",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "orlandoroofingsolutions.com"
+  ]
+ },
+ {
+  "name": "Summit Roofing Solutions",
+  "match": "summit",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "summitroofingsolutionsfl.com",
+   "summitroofingsolutions.com"
+  ]
+ },
+ {
+  "name": "Method Roofing",
+  "match": "method",
+  "place": "Orlando|Winter Park|Kissimmee|Apopka|Sanford|Oviedo|Windermere|Central Florida|, ?FL|Florida",
+  "domains": [
+   "methodroofing.com"
+  ]
+ },
+ {
+  "name": "Chris Miller Roofing",
+  "match": "miller",
+  "place": "Freeport|Butler|Kittanning|Natrona|Tarentum|Sarver|Saxonburg|Pittsburgh|, ?PA|Pennsylvania",
+  "domains": [
+   "chrismillerroofing.com"
+  ]
+ },
+ {
+  "name": "PJ Fitzpatrick",
+  "match": "fitz",
+  "place": "Freeport|Butler|Kittanning|Natrona|Tarentum|Sarver|Saxonburg|Pittsburgh|, ?PA|Pennsylvania",
+  "domains": [
+   "pjfitz.com"
+  ]
+ },
+ {
+  "name": "Excellent Exteriors",
+  "match": "excellent",
+  "place": "Freeport|Butler|Kittanning|Natrona|Tarentum|Sarver|Saxonburg|Pittsburgh|, ?PA|Pennsylvania",
+  "domains": [
+   "xxroofing.com"
+  ]
+ },
+ {
+  "name": "NuRoof",
+  "match": "nuroof",
+  "place": "Fremont|Union City|Newark|Milpitas|Hayward|San Jose|Bay Area|, ?CA|California",
+  "domains": [
+   "nuroof.pro"
+  ]
+ },
+ {
+  "name": "Avid Roofing",
+  "match": "avid",
+  "place": "Fremont|Union City|Newark|Milpitas|Hayward|San Jose|Bay Area|, ?CA|California",
+  "domains": [
+   "avidroofing.com"
+  ]
+ },
+ {
+  "name": "Mendez Roofing",
+  "match": "mendez",
+  "place": "Fremont|Union City|Newark|Milpitas|Hayward|San Jose|Bay Area|, ?CA|California",
+  "domains": [
+   "mendezroofing.com"
+  ]
+ },
+ {
+  "name": "The Brothers that just do Gutters",
+  "match": "brothers",
+  "place": "Tinley|Orland|Mokena|Frankfort|Oak Forest|, ?IL|Illinois",
+  "domains": [
+   "brothersgutters.com"
+  ]
+ },
+ {
+  "name": "Mueller Roofing",
+  "match": "mueller",
+  "place": "Tinley|Orland|Mokena|Frankfort|Oak Forest|, ?IL|Illinois",
+  "domains": [
+   "muellerroofinginc.com"
+  ]
+ },
+ {
+  "name": "Custom Gutter Solutions",
+  "match": "custom gutter",
+  "place": "Tinley|Orland|Mokena|Frankfort|Oak Forest|, ?IL|Illinois",
+  "domains": [
+   "customguttersolutions.com",
+   "customguttersolutionsinc.com"
+  ]
+ },
+ {
+  "name": "ARC Roofing",
+  "match": "arc",
+  "place": "Miami|Kendall|Homestead|Doral|Dade|, ?FL|Florida",
+  "domains": [
+   "arcroofingco.com"
+  ]
+ },
+ {
+  "name": "TRC Inc",
+  "match": "trc",
+  "place": "Miami|Kendall|Homestead|Doral|Dade|, ?FL|Florida",
+  "domains": [
+   "trcincmia.com"
+  ]
+ },
+ {
+  "name": "Firc State Roofing",
+  "match": "firc",
+  "place": "Miami|Kendall|Homestead|Doral|Dade|, ?FL|Florida",
+  "domains": [
+   "fircstateroofing.com",
+   "fircstateroofinginc.com"
+  ]
+ },
+ {
+  "name": "GNSD Unlimited Roof Service",
+  "match": "gnsd",
+  "place": "Miami|Kendall|Homestead|Doral|Dade|, ?FL|Florida",
+  "domains": [
+   "gnsdroofing.com",
+   "gnsdunlimited.com"
+  ]
+ },
+ {
+  "name": "Gold Star Roofing",
+  "match": "gold star",
+  "place": "Miami|Kendall|Homestead|Doral|Dade|, ?FL|Florida",
+  "domains": [
+   "goldstarroofingfl.com",
+   "goldstarroofing.com"
+  ]
+ },
+ {
+  "name": "M3 Roofing",
+  "match": "m3",
+  "place": "Miami|Kendall|Homestead|Doral|Dade|, ?FL|Florida",
+  "domains": [
+   "m3roofing.com",
+   "m3roofingfl.com"
+  ]
+ },
+ {
+  "name": "Highpoint Roofing",
+  "match": "highpoint",
+  "place": "Miami|Kendall|Homestead|Doral|Dade|, ?FL|Florida",
+  "domains": [
+   "highpointroofingfl.com",
+   "highpointroofing.com"
+  ]
+ },
+ {
+  "name": "Roofer Mike",
+  "match": "mike",
+  "place": "Miami|Kendall|Homestead|Doral|Dade|, ?FL|Florida",
+  "domains": [
+   "roofermike.com"
+  ]
+ }
+]
