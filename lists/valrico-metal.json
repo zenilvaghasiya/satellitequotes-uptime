@@ -1,0 +1,102 @@
+[
+ {
+  "name": "Interlock Roofing of America",
+  "match": "interlock",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "interlockroofing.com"
+  ]
+ },
+ {
+  "name": "Dynamic Roofing Concepts",
+  "match": "dynamic",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "dynamicroofingconcepts.com",
+   "dynamicroofing.com"
+  ]
+ },
+ {
+  "name": "Hytz Roofing",
+  "match": "hytz",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "hytzroofing.com"
+  ]
+ },
+ {
+  "name": "Quick Quote Roofing",
+  "match": "quick quote",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "quickquoteroofing.com"
+  ]
+ },
+ {
+  "name": "CMR Construction & Roofing",
+  "match": "cmr",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "cmrroofing.com",
+   "cmrconstructionandroofing.com"
+  ]
+ },
+ {
+  "name": "RN Roofing",
+  "match": "rn ",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "rnroof.com"
+  ]
+ },
+ {
+  "name": "Elite Roofing Services",
+  "match": "elite",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "eliteroofingservices.com"
+  ]
+ },
+ {
+  "name": "Certified Roofers & General Contractors",
+  "match": "certified roofers",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "certifiedroofersfl.com",
+   "certifiedroofers.com"
+  ]
+ },
+ {
+  "name": "Roof Panda",
+  "match": "panda",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "roofpanda.com"
+  ]
+ },
+ {
+  "name": "Universal Roof & Contracting",
+  "match": "universal",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "universalroofandcontracting.com",
+   "universalroofing.com"
+  ]
+ },
+ {
+  "name": "Bayside Roofing",
+  "match": "bayside",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "baysideroofing.com"
+  ]
+ },
+ {
+  "name": "Tampa Bay Metal Roofing",
+  "match": "metal",
+  "place": "Valrico|Brandon|Riverview|Tampa|Hillsborough|Lithia|Seffner|Plant City|, ?FL|Florida",
+  "domains": [
+   "tampabaymetalroofing.com"
+  ]
+ }
+]
