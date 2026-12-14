@@ -1,0 +1,89 @@
+[
+ {
+  "name": "Coburn Roof Company",
+  "match": "coburn",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "coburnroofing.com",
+   "coburnroofco.com",
+   "coburnroof.net"
+  ]
+ },
+ {
+  "name": "Harbor Lake Roofing",
+  "match": "harbor lake",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "harborlakeroofing.com"
+  ]
+ },
+ {
+  "name": "Best Choice Roofing LA",
+  "match": "best choice",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "bestchoiceroofing.com"
+  ]
+ },
+ {
+  "name": "Top Roofing Inc",
+  "match": "top roofing",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "toproofinginc.com",
+   "toproofingla.com"
+  ]
+ },
+ {
+  "name": "Reign Roofing LA",
+  "match": "reign",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "reignroofingla.com",
+   "reignroofing.com"
+  ]
+ },
+ {
+  "name": "The Best West Roofing",
+  "match": "best west",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "thebestwestroofing.com",
+   "bestwestroofing.com"
+  ]
+ },
+ {
+  "name": "All In Roofing",
+  "match": "all in",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "allinroofing.com",
+   "allinroofingla.com"
+  ]
+ },
+ {
+  "name": "Clear View Roofing",
+  "match": "clear view",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "clearviewroofing.com",
+   "clearviewroofingandconstruction.com"
+  ]
+ },
+ {
+  "name": "Future Roofs",
+  "match": "future",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "futureroofs.com"
+  ]
+ },
+ {
+  "name": "Carson Elite Roofing",
+  "match": "carson elite",
+  "place": "Los Angeles|Culver City|Inglewood|Hawthorne|Westchester|Santa Monica|Beverly Hills|Torrance|LA County|Southern California|, ?CA|California",
+  "domains": [
+   "carsoneliteroofing.com"
+  ]
+ }
+]
