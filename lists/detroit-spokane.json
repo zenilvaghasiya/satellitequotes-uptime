@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Schoenherr Roofing",
+  "match": "schoenherr",
+  "place": "Detroit|Redford|Dearborn|Livonia|Southfield|Westland|Wayne County|, ?MI|Michigan",
+  "domains": [
+   "schoenherrroofing.com"
+  ]
+ },
+ {
+  "name": "Roof of Southeast Michigan",
+  "match": "southeast",
+  "place": "Detroit|Redford|Dearborn|Livonia|Southfield|Westland|Wayne County|, ?MI|Michigan",
+  "domains": [
+   "roofofsoutheastmichigan.com",
+   "roofsemi.com"
+  ]
+ },
+ {
+  "name": "Fisher Group & Company Roofing",
+  "match": "fisher",
+  "place": "Detroit|Redford|Dearborn|Livonia|Southfield|Westland|Wayne County|, ?MI|Michigan",
+  "domains": [
+   "fishergroupco.com",
+   "fisherroofing.com"
+  ]
+ },
+ {
+  "name": "Vault Roofing",
+  "match": "vault",
+  "place": "Detroit|Redford|Dearborn|Livonia|Southfield|Westland|Wayne County|, ?MI|Michigan",
+  "domains": [
+   "vaultroofing.com",
+   "vaultroofingmi.com"
+  ]
+ },
+ {
+  "name": "Rapid Roofing",
+  "match": "rapid",
+  "place": "Detroit|Redford|Dearborn|Livonia|Southfield|Westland|Wayne County|, ?MI|Michigan",
+  "domains": [
+   "rapidroofingmi.com",
+   "rapidroofing.com"
+  ]
+ },
+ {
+  "name": "Holbrooks Roofing",
+  "match": "holbrook",
+  "place": "Detroit|Redford|Dearborn|Livonia|Southfield|Westland|Wayne County|, ?MI|Michigan",
+  "domains": [
+   "holbrooksroofing.com"
+  ]
+ },
+ {
+  "name": "Galloway Roofing & Siding",
+  "match": "galloway",
+  "place": "Spokane|Liberty Lake|Veradale|Greenacres|, ?WA|Washington",
+  "domains": [
+   "gallowayroofing.com",
+   "gallowayroofingandsiding.com"
+  ]
+ },
+ {
+  "name": "Quality Contracting Solutions",
+  "match": "quality",
+  "place": "Spokane|Liberty Lake|Veradale|Greenacres|, ?WA|Washington",
+  "domains": [
+   "qualitycontractingsolutions.com",
+   "qcsroofing.com"
+  ]
+ },
+ {
+  "name": "Advance Roofing",
+  "match": "advance",
+  "place": "Spokane|Liberty Lake|Veradale|Greenacres|, ?WA|Washington",
+  "domains": [
+   "advanceroofingllc.com",
+   "advanceroofingspokane.com"
+  ]
+ },
+ {
+  "name": "Dynasty Roofing",
+  "match": "dynasty",
+  "place": "Spokane|Liberty Lake|Veradale|Greenacres|, ?WA|Washington",
+  "domains": [
+   "dynastyroofing.com",
+   "dynastyroofingspokane.com"
+  ]
+ },
+ {
+  "name": "Heritage Roofing & Construction",
+  "match": "heritage",
+  "place": "Spokane|Liberty Lake|Veradale|Greenacres|, ?WA|Washington",
+  "domains": [
+   "heritageroofingspokane.com",
+   "heritageroofingandconstruction.com"
+  ]
+ },
+ {
+  "name": "Jimmy's Roofing",
+  "match": "jimmy",
+  "place": "Spokane|Liberty Lake|Veradale|Greenacres|, ?WA|Washington",
+  "domains": [
+   "jimmysroofing.com",
+   "jimmysroofingspokane.com"
+  ]
+ },
+ {
+  "name": "509 Roofs",
+  "match": "509",
+  "place": "Spokane|Liberty Lake|Veradale|Greenacres|, ?WA|Washington",
+  "domains": [
+   "509roofs.com"
+  ]
+ }
+]
