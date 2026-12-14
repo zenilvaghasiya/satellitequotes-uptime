@@ -1,0 +1,81 @@
+[
+ {
+  "name": "Hull Brothers Roofing",
+  "match": "hull",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "hullbrothersroofing.com",
+   "hullbros.com"
+  ]
+ },
+ {
+  "name": "Olympus Roofing & Solar",
+  "match": "olympus",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "olympusroofing.com",
+   "olympusroofingandsolar.com"
+  ]
+ },
+ {
+  "name": "City Roofing Inc",
+  "match": "city roofing",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "cityroofinginc.com",
+   "cityroofingla.com"
+  ]
+ },
+ {
+  "name": "Coburn Roof Company",
+  "match": "coburn",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "coburnroof.com",
+   "coburnroofcompany.com"
+  ]
+ },
+ {
+  "name": "Samuel Roofing Inc",
+  "match": "samuel",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "samuelroofing.com",
+   "samuelroofinginc.com"
+  ]
+ },
+ {
+  "name": "Watershield Roofing",
+  "match": "watershield",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "watershieldroofing.com",
+   "watershieldroofingco.com"
+  ]
+ },
+ {
+  "name": "Confirmed Roofing Experts",
+  "match": "confirmed",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "confirmedroofingexperts.com"
+  ]
+ },
+ {
+  "name": "Orian Roofing",
+  "match": "orian",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "orianroofing.com"
+  ]
+ },
+ {
+  "name": "Hexagon Construction",
+  "match": "hexagon",
+  "place": "Los Angeles|Culver City|Inglewood|Baldwin Hills|West Adams|Mid-City|Hawthorne|Santa Monica|Beverly Hills|LA County|, ?CA|California",
+  "domains": [
+   "hexagonconstruction.com",
+   "hexagonconstructionla.com"
+  ]
+ }
+]
