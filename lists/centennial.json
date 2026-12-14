@@ -1,0 +1,61 @@
+[
+ {
+  "name": "Colorado's Best Roofing",
+  "match": "best",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|, ?CO|Colorado",
+  "domains": [
+   "coloradosbestroofing.com"
+  ]
+ },
+ {
+  "name": "Key Roofing & Exteriors",
+  "match": "key",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|, ?CO|Colorado",
+  "domains": [
+   "keyroofingco.com",
+   "keyroofingandexteriors.com"
+  ]
+ },
+ {
+  "name": "Top That Roofing",
+  "match": "top that",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|, ?CO|Colorado",
+  "domains": [
+   "topthatroofing.com"
+  ]
+ },
+ {
+  "name": "HB Contracting",
+  "match": "hb",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|, ?CO|Colorado",
+  "domains": [
+   "hbcontracting.com",
+   "hbcontractingco.com"
+  ]
+ },
+ {
+  "name": "Metro City Roofing",
+  "match": "metro",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|, ?CO|Colorado",
+  "domains": [
+   "metrocityroofing.com"
+  ]
+ },
+ {
+  "name": "Centennial Roofing Plus",
+  "match": "centennial roofing",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|, ?CO|Colorado",
+  "domains": [
+   "centennialroofingplus.com"
+  ]
+ },
+ {
+  "name": "Exceptional Exteriors",
+  "match": "exceptional",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|, ?CO|Colorado",
+  "domains": [
+   "exceptionalexteriors.com",
+   "exceptionalexteriorsco.com"
+  ]
+ }
+]
