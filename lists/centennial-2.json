@@ -1,0 +1,97 @@
+[
+ {
+  "name": "UB Code Roofing",
+  "match": "code",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "ubcoderoofing.com"
+  ]
+ },
+ {
+  "name": "Assurance Contractors",
+  "match": "assurance",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "assurancecontractors.com",
+   "assurancecontractorsinc.com"
+  ]
+ },
+ {
+  "name": "Triple J Roofing",
+  "match": "triple j",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "triplejroofing.com",
+   "triplejincroofing.com"
+  ]
+ },
+ {
+  "name": "Gardner Roofing",
+  "match": "gardner",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "gardnerroofing.com",
+   "gardnerroofingco.com"
+  ]
+ },
+ {
+  "name": "Integrity Roofing & Painting",
+  "match": "integrity",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "integrityroofingandpainting.com",
+   "integrityroofingco.com"
+  ]
+ },
+ {
+  "name": "Colorado Superior Roofing",
+  "match": "superior",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "coloradosuperiorroofing.com",
+   "coloradosuperior.com"
+  ]
+ },
+ {
+  "name": "The Roof Dr",
+  "match": "roof dr",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "theroofdr.com",
+   "roofdrcolorado.com"
+  ]
+ },
+ {
+  "name": "Endeavor Exteriors",
+  "match": "endeavor",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "endeavorexteriors.com"
+  ]
+ },
+ {
+  "name": "ARCM Roofing",
+  "match": "arcm",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "arcmroofing.com"
+  ]
+ },
+ {
+  "name": "Roofcorp of Metro Denver",
+  "match": "roofcorp",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "roofcorp.com",
+   "roofcorpdenver.com"
+  ]
+ },
+ {
+  "name": "FTC Roofing",
+  "match": "ftc",
+  "place": "Centennial|Aurora|Parker|Englewood|Littleton|Denver|Highlands Ranch|Front Range|, ?CO|Colorado",
+  "domains": [
+   "ftcroofing.com"
+  ]
+ }
+]
