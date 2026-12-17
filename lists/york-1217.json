@@ -1,0 +1,66 @@
+[
+ {
+  "name": "Miller's Roofing",
+  "match": "miller",
+  "place": "York|Dover|Red Lion|Dallastown|Hanover|Spring Grove|Shrewsbury|Glen Rock|Wrightsville|Mount Wolf|Manchester|, ?PA|Pennsylvania",
+  "domains": [
+   "millersroofinginc.com"
+  ]
+ },
+ {
+  "name": "Shiloh Roofing",
+  "match": "shiloh",
+  "place": "York|Dover|Red Lion|Dallastown|Hanover|Spring Grove|Shrewsbury|Glen Rock|Wrightsville|Mount Wolf|Manchester|, ?PA|Pennsylvania",
+  "domains": [
+   "shilohroofing.com"
+  ]
+ },
+ {
+  "name": "Anderson Roofing and Exteriors",
+  "match": "anderson",
+  "place": "York|Dover|Red Lion|Dallastown|Hanover|Spring Grove|Shrewsbury|Glen Rock|Wrightsville|Mount Wolf|Manchester|, ?PA|Pennsylvania",
+  "domains": [
+   "andersonroofingpa.com"
+  ]
+ },
+ {
+  "name": "Joyland Roofing",
+  "match": "joyland",
+  "place": "York|Dover|Red Lion|Dallastown|Hanover|Spring Grove|Shrewsbury|Glen Rock|Wrightsville|Mount Wolf|Manchester|, ?PA|Pennsylvania",
+  "domains": [
+   "joylandroofing.com"
+  ]
+ },
+ {
+  "name": "Triple R Roofing",
+  "match": "triple r",
+  "place": "York|Dover|Red Lion|Dallastown|Hanover|Spring Grove|Shrewsbury|Glen Rock|Wrightsville|Mount Wolf|Manchester|, ?PA|Pennsylvania",
+  "domains": [
+   "tripleroofing.com"
+  ]
+ },
+ {
+  "name": "Dallastown Roofing",
+  "match": "dallastown",
+  "place": "York|Dover|Red Lion|Dallastown|Hanover|Spring Grove|Shrewsbury|Glen Rock|Wrightsville|Mount Wolf|Manchester|, ?PA|Pennsylvania",
+  "domains": [
+   "dallastownroofing.com"
+  ]
+ },
+ {
+  "name": "Roof Right",
+  "match": "roof right",
+  "place": "York|Dover|Red Lion|Dallastown|Hanover|Spring Grove|Shrewsbury|Glen Rock|Wrightsville|Mount Wolf|Manchester|, ?PA|Pennsylvania",
+  "domains": [
+   "roofright.com"
+  ]
+ },
+ {
+  "name": "Alpha Exterior Designs",
+  "match": "alpha",
+  "place": "York|Dover|Red Lion|Dallastown|Hanover|Spring Grove|Shrewsbury|Glen Rock|Wrightsville|Mount Wolf|Manchester|, ?PA|Pennsylvania",
+  "domains": [
+   "alphaexteriordesigns.com"
+  ]
+ }
+]
