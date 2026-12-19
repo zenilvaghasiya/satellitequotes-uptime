@@ -1,0 +1,50 @@
+[
+ {
+  "name": "SSKM Construction",
+  "match": "sskm",
+  "place": "Walden|Montgomery|Newburgh|Orange County|Middletown|Hudson Valley|Rock Tavern|Maybrook|, ?NY|New York",
+  "domains": [
+   "sskmconstructioncorp.com"
+  ]
+ },
+ {
+  "name": "Hudson Valley Roofers",
+  "match": "hudson valley",
+  "place": "Walden|Montgomery|Newburgh|Orange County|Middletown|Hudson Valley|Rock Tavern|Maybrook|, ?NY|New York",
+  "domains": [
+   "hvroofers.com"
+  ]
+ },
+ {
+  "name": "Gonzales Roofing",
+  "match": "gonzales",
+  "place": "Walden|Montgomery|Newburgh|Orange County|Middletown|Hudson Valley|Rock Tavern|Maybrook|, ?NY|New York",
+  "domains": [
+   "gonzalesroofing.com"
+  ]
+ },
+ {
+  "name": "Klaus Larsen Roofing",
+  "match": "larsen",
+  "place": "Walden|Montgomery|Newburgh|Orange County|Middletown|Hudson Valley|Rock Tavern|Maybrook|, ?NY|New York",
+  "domains": [
+   "klauslarsenroofinghvny.com"
+  ]
+ },
+ {
+  "name": "Appalachian Contracting",
+  "match": "appalachian",
+  "place": "Walden|Montgomery|Newburgh|Orange County|Middletown|Hudson Valley|Rock Tavern|Maybrook|, ?NY|New York",
+  "domains": [
+   "appalachiancontracting.net"
+  ]
+ },
+ {
+  "name": "Firehouse Roofing",
+  "match": "firehouse",
+  "place": "Walden|Montgomery|Newburgh|Orange County|Middletown|Hudson Valley|Rock Tavern|Maybrook|, ?NY|New York",
+  "domains": [
+   "firehouseroofingny.com"
+  ]
+ }
+]
