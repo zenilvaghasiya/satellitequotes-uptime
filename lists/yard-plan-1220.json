@@ -1,0 +1,90 @@
+[
+ {
+  "name": "Turn2Turf",
+  "match": "turn2turf",
+  "place": "Goodyear|Arizona|AZ",
+  "domains": [
+   "turn2turf.com"
+  ]
+ },
+ {
+  "name": "West Valley Desert Landscaping",
+  "match": "west valley",
+  "place": "Buckeye|Avondale|Arizona|AZ",
+  "domains": [
+   "westvalleydesertlandscapingaz.com"
+  ]
+ },
+ {
+  "name": "AE Outdoor Living",
+  "match": "ae outdoor",
+  "place": "Peoria|Arizona|AZ",
+  "domains": [
+   "aeoutdoorliving.com"
+  ]
+ },
+ {
+  "name": "We Do Hardscape",
+  "match": "hardscape",
+  "place": "Glendale|Arizona|AZ",
+  "domains": [
+   "wedohardscape.com"
+  ]
+ },
+ {
+  "name": "Arizona Brick Pavers",
+  "match": "brick pavers",
+  "place": "Phoenix|Arizona|AZ",
+  "domains": [
+   "arizonabrickpaversllc.com"
+  ]
+ },
+ {
+  "name": "Majestic Hardscape & Landscape Design",
+  "match": "majestic",
+  "place": "Queen Creek|Arizona|AZ",
+  "domains": [
+   "majesticturfandpavers.com"
+  ]
+ },
+ {
+  "name": "Pristine Green",
+  "match": "pristine",
+  "place": "Gilbert|Arizona|AZ",
+  "domains": [
+   "pristinegreenaz.com"
+  ]
+ },
+ {
+  "name": "AZ Top Remodeling",
+  "match": "top remodeling",
+  "place": "Mesa|Arizona|AZ",
+  "domains": [
+   "aztopremodeling.com"
+  ]
+ },
+ {
+  "name": "J or J Landscape",
+  "match": "j or j",
+  "place": "Las Vegas|Nevada|NV",
+  "domains": [
+   "jorjlandscape.com"
+  ]
+ },
+ {
+  "name": "Custom Touch Landscape",
+  "match": "custom touch",
+  "place": "Las Vegas|Nevada|NV",
+  "domains": [
+   "customtouchlv.com"
+  ]
+ },
+ {
+  "name": "Everything Turf Pros",
+  "match": "everything turf",
+  "place": "Las Vegas|Nevada|NV",
+  "domains": [
+   "everythingturfpros.com"
+  ]
+ }
+]
