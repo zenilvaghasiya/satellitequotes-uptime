@@ -1,0 +1,11 @@
+[
+ {"name":"Bunker Roofing","match":"bunker","place":"Las Vegas","domains":["bunkerroofing.company"]},
+ {"name":"A Step Above Roofs","match":"step above","place":"Las Vegas|Nevada","domains":["astepaboveroofs.com"]},
+ {"name":"Roof Doctors","match":"roof doctors","place":"Las Vegas|Nevada","domains":["theroofdoctors.net"]},
+ {"name":"Preferred Roofing","match":"preferred roofing","place":"Las Vegas","domains":["preferredroofinglv.com","preferredroofingnv.com"]},
+ {"name":"Eco Smart Roofing Specialists","match":"eco ?smart","place":"Las Vegas","domains":["ecosmartroofingspecialistslasvegas.com"]},
+ {"name":"Best Choice Roofing","match":"best choice","place":"Las Vegas","domains":["bestchoiceroofing.com"]},
+ {"name":"TORC Roofing","match":"torc","place":"Las Vegas","domains":["torcroofing.com","torclv.com"]},
+ {"name":"1st Quality Roofing","match":"1st quality|first quality","place":"Las Vegas","domains":["1stqualityroofing.com","1stqualityroofinglv.com"]},
+ {"name":"Nation Roofing","match":"nation","place":"Las Vegas","domains":["nationroofer.com"]}
+]
