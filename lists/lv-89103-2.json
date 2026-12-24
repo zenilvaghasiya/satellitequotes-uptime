@@ -1,0 +1,9 @@
+[
+ {"name":"Super Exterior","match":"super exterior","place":"Henderson|Las Vegas","domains":["superexterior.com","superexteriorlv.com"]},
+ {"name":"First Quality Roofing","match":"first quality","place":"Las Vegas|Henderson","domains":["firstqualityroofinglv.com","firstqualityroofingnv.com","firstqualityroofing.com"]},
+ {"name":"SR Builders","match":"sr builders","place":"Las Vegas","domains":["srbuilderslv.com","srbuilders.com","srbuildersnv.com"]},
+ {"name":"Source 1 Roofing","match":"source 1|source one","place":"Las Vegas","domains":["source1roofing.com","source1roofinglv.com"]},
+ {"name":"Fortitude Roofing","match":"fortitude","place":"Las Vegas|Henderson","domains":["fortituderoofing.com","fortituderoofinglv.com"]},
+ {"name":"Henderson Roofing Services","match":"henderson roofing","place":"Henderson","domains":["hendersonroofingservices.com"]},
+ {"name":"The Roofing Company LV","match":"roofing company","place":"Las Vegas","domains":["theroofingcompanylv.com"]}
+]
