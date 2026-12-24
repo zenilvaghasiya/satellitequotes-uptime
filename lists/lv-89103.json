@@ -1,0 +1,12 @@
+[
+ {"name":"Vegas Born Roofing","match":"vegas born","place":"Las Vegas","domains":["vegasbornroofing.com"]},
+ {"name":"D&L Roofing","match":"d ?& ?l|d and l","place":"Las Vegas|Paradise","domains":["dlroofinglv.com","dandlroofing.com","dlroofingnv.com"]},
+ {"name":"Gurr Brothers Roofing","match":"gurr","place":"Las Vegas","domains":["gurrbrothersroofing.com","gurrbrothers.com"]},
+ {"name":"Desert Valley Roofing","match":"desert valley","place":"Las Vegas","domains":["desertvalleyroofing.com","desertvalleyroofinglv.com"]},
+ {"name":"Roof It Right","match":"roof it right","place":"Las Vegas","domains":["roofitrightinc.com","roofitrightlv.com"]},
+ {"name":"Ariat Roofing","match":"ariat","place":"Las Vegas","domains":["ariatroofing.com"]},
+ {"name":"Rhino Roofing","match":"rhino","place":"Las Vegas","domains":["rhinoroofinglv.com","rhinoroofingnv.com"]},
+ {"name":"The Roofing Company LV","match":"roofing company","place":"Las Vegas","domains":["theroofingcompanylv.com","theroofingcompanyllc.com"]},
+ {"name":"A 1 All American Roofing","match":"all american","place":"Las Vegas","domains":["a1allamericanroofing.com","allamericanroofinglv.com"]},
+ {"name":"S&K Roofing","match":"s ?& ?k|s and k","place":"Las Vegas","domains":["skroofinglv.com","skroofingnv.com"]}
+]
