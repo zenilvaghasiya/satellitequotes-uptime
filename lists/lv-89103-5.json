@@ -1,0 +1,15 @@
+[
+ {"name":"Desert Bloom Roofing","match":"desert bloom","place":"Las Vegas","domains":["desertbloomroofing.com"]},
+ {"name":"JV Roof Services","match":"jv roof","place":"Las Vegas","domains":["jvroofinglv.com"]},
+ {"name":"Desert Valley Roofing","match":"desert valley","place":"Las Vegas","domains":["desertvalleyroofingvegas.com"]},
+ {"name":"702 Roofing","match":"702 roofing","place":"Las Vegas|Henderson","domains":["702roofing.com"]},
+ {"name":"Silver Valley Roofing","match":"silver valley","place":"Las Vegas","domains":["silvervalleyroofinglv.com"]},
+ {"name":"Henderson Roof Pros","match":"henderson roof pros","place":"Henderson","domains":["hendersonroofpros.com"]},
+ {"name":"Advosy Roofing","match":"advosy","place":"Henderson|Las Vegas","domains":["advosy.com"]},
+ {"name":"Cooper Roofing & Solar","match":"cooper","place":"Las Vegas","domains":["cooperroofingandsolar.com","cooperroofingsolar.com","cooperroofing.com"]},
+ {"name":"Redstone Roofing","match":"redstone","place":"Las Vegas","domains":["redstoneroofinglv.com","redstoneroofing.com","redstoneroofingnv.com"]},
+ {"name":"J&Y Roofing","match":"j ?& ?y|j and y","place":"Las Vegas","domains":["jyroofing.com","jandyroofing.com","jyroofinglv.com"]},
+ {"name":"A Step Above Roofing","match":"step above","place":"Las Vegas","domains":["astepaboveroofing.com","stepaboveroofing.com","astepaboveinc.com"]},
+ {"name":"Right Way Roofing","match":"right way","place":"Las Vegas|Henderson","domains":["rightwayroofinglv.com","rightwayroofingnv.com"]},
+ {"name":"Roof It Right","match":"roof it right","place":"Las Vegas","domains":["roofitright.com"]}
+]
