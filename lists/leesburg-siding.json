@@ -1,0 +1,14 @@
+[
+ {"name":"Highland Exteriors Group","match":"highland","place":"Florida|FL\\b|Orlando|Altamonte","domains":["highlandexteriors.group","highlandexteriorsgroup.com"]},
+ {"name":"Morgan Exteriors","match":"morgan","place":"Clermont|Orlando|Florida","domains":["morganexteriorsinc.com","morganexteriors.com"]},
+ {"name":"All Florida Exteriors","match":"all florida","place":"Florida|FL\\b","domains":["allfloridaexteriors.com"]},
+ {"name":"Creative Remodeling of Orlando","match":"creative remodeling","place":"Orlando|Florida","domains":["creativeremodelingoforlando.com","creativeremodelingorlando.com"]},
+ {"name":"National HomeCraft","match":"homecraft","place":"Ocala|Florida","domains":["nationalhomecraft.com","nationalhomecraftllc.com"]},
+ {"name":"C Musick Construction","match":"musick","place":"Ocala|Florida","domains":["cmusickconstruction.com","musickconstruction.com"]},
+ {"name":"Top Notch Siding","match":"top notch","place":"Clermont|Florida|FL\\b","domains":["topnotchsiding.com","topnotchsidingcorp.com","topnotchsidingfl.com"]},
+ {"name":"KMAX","match":"kmax","place":"Tavares|Florida","domains":["kmaxllc.com","kmaxconstruction.com"]},
+ {"name":"Lake Square Aluminum","match":"lake square","place":"Leesburg|Florida","domains":["lakesquarealuminum.com"]},
+ {"name":"Advantage Roofing","match":"advantage","place":"Orlando|Tavares|Florida","domains":["advantageroofinginc.com","advantageroofing.com"]},
+ {"name":"Marshall Roofing & Contracting","match":"marshall","place":"Florida|Lady Lake|New Port Richey","domains":["marshallroofingandcontracting.com","marshallroofingfl.com"]},
+ {"name":"JR Siding Services","match":"jr siding","place":"Florida|Leesburg|Orlando","domains":["jrsidingservices.com","jrsiding.com"]}
+]
